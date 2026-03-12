@@ -1,0 +1,22 @@
+{
+  "name": "flip-the-coin-master",
+  "version": "1.0.0",
+  "description": "![Thumbnail for the Flip The Coin coding challenge](./thumbnail.jpg)",
+  "main": "logic.js",
+  "scripts": {
+    "start": "npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhijeetgorhe26/flip-the-coin-master.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abhijeetgorhe26/flip-the-coin-master/issues"
+  },
+  "homepage": "https://github.com/abhijeetgorhe26/flip-the-coin-master#readme"
+}
