@@ -1,0 +1,108 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     height: 100vh;
+     background-color: rgb(67, 67, 137);
+
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+ }
+
+ /*This is main design*/
+
+
+ .main {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     margin: 20px;
+     text-align: center;
+ }
+
+
+
+ #card1,
+ #card2 {
+     display: none;
+ }
+
+ /* Show only the one with the 'visible' class */
+ .visible {
+     display: block !important;
+ }
+
+ .card {
+     display: none;
+     /* Hidden by default */
+     flex-direction: column;
+     align-items: center;
+     margin-bottom: 30px;
+ }
+
+
+ .card.visible {
+     display: flex !important;
+ }
+
+ h1 {
+     margin-bottom: 20px;
+     font-size: 60px;
+     font-family: 'Inter', sans-serif;
+     font-weight: 800;
+     color: white;
+     text-shadow: 1px 6px 1px rgb(55, 55, 63);
+ }
+
+ p {
+     font-family: 'Arial';
+     color: white;
+     margin-bottom: 50px;
+     font-size: 20px;
+     font-weight: 700;
+ }
+
+ img {
+     margin-bottom: 30px;
+ }
+
+
+ .btn {
+     font-size: 15px;
+     padding: 10px 20px;
+     font-weight: 600;
+     border: none;
+     border-radius: 4px;
+     background-color: #3f7eeb;
+     color: white;
+     text-decoration: none;
+ }
+
+ .btn:hover {
+     background-color: #2b67ce;
+ }
+
+
+
+
+
+ /* footer design */
+ .author-info {
+     font-size: 14px;
+     text-align: center;
+     margin-top: 16px;
+     color: rgb(255, 255, 255);
+ }
+
+ .author-info a {
+     text-decoration: none;
+     color: red;
+ }

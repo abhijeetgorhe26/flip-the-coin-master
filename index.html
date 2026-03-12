@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+  <link rel="stylesheet" href="style.css">
+  <title>Flip the coin | devChallenges.io</title>
+</head>
+
+<body>
+  <div class="main" id="main">
+    <h1>Flip the coins</h1>
+    <p>Press the coin or the button to flip the coins</p>
+
+    <div class="card visible" id="card1">
+      <img src="./resources/heads.svg" alt="head">
+      <img src="./resources/shadow.svg" alt="shadow">
+      <p id="head-text">Heads</p>
+    </div>
+
+    <div class="card" id="card2">
+      <img src="./resources/tails.svg" alt="tails">
+      <img src="./resources/shadow.svg" alt="shadow">
+      <p id="tail-text">Tails</p>
+    </div>
+    <button onclick="selectRandomCard()" id="btn" class="btn">Random</button>
+  </div>
+
+
+
+  <div class="author-info">
+    Coded by <a href="#">Abhijeet Gorhe</a> | Challenge by
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+  </div>
+
+  <script src="logic.js"></script>
+</body>
+
+</html>
